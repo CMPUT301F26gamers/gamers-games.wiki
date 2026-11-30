@@ -2,8 +2,6 @@
 
 Campsite Reservation System, CMPUT 301 Fall 2026, team gamers.
 
-## Project Part 2
-
 * [Product Backlog](Product-Backlog): all 60 user stories with story points, risk and release
 * [UI Mockups and Storyboards](UI-Mockups-and-Storyboards): every screen and how they connect
 * [CRC Cards](CRC-Cards): our main classes, what they do and who they work with
